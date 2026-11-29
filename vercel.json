@@ -1,12 +1,10 @@
 {
+  "framework": "angular",
+  "buildCommand": "npm run build",
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "http://seodashboardan.runasp.net/api/:path*"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "destination": "https://seodashboardan.runasp.net/api/:path*"
     }
   ]
 }
