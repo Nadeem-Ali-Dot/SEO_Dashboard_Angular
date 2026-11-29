@@ -2,13 +2,13 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { ApiResponse } from '../interface/api-response';
 import { ITestimonials } from '../interface/itestimonials';
-
+import { environment } from '../../environments/environment';
 @Injectable({
   providedIn: 'root',
 })
 export class TestimonialsService {
   constructor(private http:HttpClient){}
-  base_url='https://seo-dashboard-32j2.onrender.com/api/Testimonials';
+  base_url=environment.apiUrl+'/Testimonials';
   PostTestimonials(obj:FormData){
     return this.http.post<ApiResponse<ITestimonials>>(this.base_url,obj);
   }

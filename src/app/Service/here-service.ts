@@ -2,14 +2,14 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { IHero } from '../interface/ihero';
 import { ApiResponse } from '../interface/api-response';
-
+import { environment } from '../../environments/environment';
 @Injectable({
   providedIn: 'root', 
 })
 export class HereService {
   
   constructor(private http:HttpClient){}
-    base_url="https://seo-dashboard-32j2.onrender.com/api/Hero";
+    base_url=environment.apiUrl+"/Hero";
 
     PostData(obj:FormData){
   return this.http.post<ApiResponse<IHero>>(this.base_url,obj);

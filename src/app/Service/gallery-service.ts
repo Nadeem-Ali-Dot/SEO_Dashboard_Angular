@@ -2,14 +2,14 @@ import { Injectable } from '@angular/core';
 import { IGallery } from '../interface/igallery';
 import { HttpClient } from '@angular/common/http';
 import { ApiResponse } from '../interface/api-response';
-
+import { environment } from '../../environments/environment';
 @Injectable({
   providedIn: 'root',
 })
 export class GalleryService {
    constructor(private http:HttpClient){}
 
-  baseurl="https://seo-dashboard-32j2.onrender.com/api/Gallery";
+  baseurl=environment.apiUrl+"/Gallery";
   postData(formData:FormData){
      return this.http.post<ApiResponse<IGallery>>(this.baseurl,formData);
   }

@@ -2,12 +2,12 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable } from '@angular/core';
 import { ISeosetting } from '../interface/iseosetting';
 import { ApiResponse } from '../interface/api-response';
-
+import { environment } from '../../environments/environment';
 @Injectable({
   providedIn: 'root',
 })
 export class SEOSettingsservice {
-  base_url="https://seo-dashboard-32j2.onrender.com/api/Seo";
+  base_url=environment.apiUrl+"/Seo";
   constructor(private http:HttpClient){}
 
   postDate(obj:ISeosetting){
