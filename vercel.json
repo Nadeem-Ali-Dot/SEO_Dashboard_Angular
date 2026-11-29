@@ -4,7 +4,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://seodashboardan.runasp.net/api/:path*"
+      "destination": "http://seodashboardan.runasp.net/api/:path*"
     }
   ]
 }

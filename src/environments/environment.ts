@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'https://seodashboardan.runasp.net/api'
+  apiUrl: 'http://seodashboardan.runasp.net/api'
 };
